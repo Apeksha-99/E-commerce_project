@@ -14,7 +14,7 @@ app.use(cors());
 //project will be connect to express at port 4000
 
 //Database connection
-mongoose.connect('mongodb+srv://ribin21382_db_user:ribin_2024@cluster1.a3ctty2.mongodb.net/Ecommerce')
+mongoose.connect('mongodb+srv://username:password@cluster1.a3ctty2.mongodb.net/Ecommerce')
 
 // API Creation
 app.get("/",(req,res)=>{
